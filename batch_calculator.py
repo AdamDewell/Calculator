@@ -31,5 +31,5 @@ def process_calculation(operation, a_text, b_text):
             return ("ERROR", "", "DIVISION_BY_ZERO")
         result = divide(a, b)
 
-    return ("OK", result, "")the brief for the full contract. You may add small helper functions.
+    return ("OK", result, "")
 
