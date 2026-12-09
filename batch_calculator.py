@@ -1,4 +1,4 @@
-"""Cooooooomplete this function for the SCCM4910 coursework.
+"""Complete this function for the SCCM4910 coursework.
 
 Place this file beside your existing lab calculator.py. The runner and
 file handling are supplied; write your own processing logic and tests.
@@ -32,5 +32,4 @@ def process_calculation(operation, a_text, b_text):
         result = divide(a, b)
 
     return ("OK", result, "")the brief for the full contract. You may add small helper functions.
-    """
-    raise NotImplementedError("Complete process_calculation for the coursework")
+
