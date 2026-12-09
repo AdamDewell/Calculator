@@ -4,10 +4,35 @@ Place this file beside your existing lab calculator.py. The runner and
 file handling are supplied; write your own processing logic and tests.
 """
 
-from calculator2 import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide
 
 
 def process_calculation(operation, a_text, b_text):
+
+    if operation not in ("add", "subtract", "multiply", "divide"):
+        return("ERROR", "", "UNKOWN_OPERATION")
+
+    a = a_text.strip()
+    b = b_text.strip()
+    
+    try:
+        a = float(a)
+        b = float(b)
+    except:
+        return("ERROR", "", "INVALID_NUMBER")
+
+    if operation == "add":
+        result = add(a, b)
+    elif operation == "subtract":
+        result = subtract(a, b)
+    elif operation == "multiply":
+        result = multiply(a, b)
+    else:
+        if b == 0:
+            return("ERROR", "", "DIVISION_BY_ZERO")
+        result = divide(a, b)
+
+    return("OK", result, "")
     """Return (status, result, error_code) for one calculation.
 
     Inputs are strings. Trim whitespace and use the four imported lab functions.
