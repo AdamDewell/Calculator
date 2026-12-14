@@ -4,7 +4,10 @@ on:
   push:
     branches: [main, coursework]
   pull_request:
+<<<<<<< HEAD
     branches: [main, coursework]
+=======
+>>>>>>> origin/main
 
 permissions:
   contents: read
@@ -15,7 +18,10 @@ jobs:
     steps:
       - name: Check out the code
         uses: actions/checkout@v4
+<<<<<<< HEAD
 
+=======
+>>>>>>> origin/main
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
