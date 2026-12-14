@@ -27,11 +27,19 @@ def main():
                 else:
                         print(f"Unkown operator: {op}")
 
+<<<<<<< HEAD
+#def CircleArea(r):
+#        if r>= 0:
+#               return 3.14 * r * r
+#        else:
+#               return "Error"
+=======
 def CircleArea(r):
         if r>= 0:
                return 3.14 * r * r
         else:
                return "Error"
+>>>>>>> origin/main
 
 if __name__ == "__main__":
         main()

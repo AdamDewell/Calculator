@@ -16,18 +16,77 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
+<<<<<<< HEAD
+
+- Starting commit:
+  . 806f557f8fef481fe6ab25d27f8ffd7f91311eb5
+
+- Reused lab files, tests and examples: 
+  . calculator.py
+  . calculator_test.py
+
+- Feature branch and PR:
+  . Branch: coursework
+  . Pull request: Not created yet
+
+- Self-review: 
+  . The changes to batch_calculator worked as intended with the valid tests reporting successsfully and the errors reported with the appropriate response based on the exact error.
+=======
 806f557f8fef481fe6ab25d27f8ffd7f91311eb5
 m
 - Starting commit: [hash before coursework changes]
 - Reused lab files, tests and examples: [identify and acknowledge]
 - Feature branch and PR: [name, URL and saved PR file in evidence/]
 - Self-review: [what you checked in the diff and the outcome]
+>>>>>>> origin/main
 
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
+<<<<<<< HEAD
+- Requirement and retained test: 
+  . R1 - R3
+  . Test file: test_batch_calculator.py
+  . Test function: test_process_calculation
+
+- Expected result and actual failure: 
+  . Expected: process_calculation("add", "7", "5")
+  . Return ("OK", 12, "")
+  . Actual: NotImplementedError
+
+- Before/fix commits: 
+  . Before commit - 180dacc172da425518ca20f68d2c01be2d30343b
+  . Fix commit - 7d3009172f740a531f1b8731173ca86859ecee65
+
+- Failing/passing local runs:
+  . Command: python -m pytest -v
+  . Failing: The test failed before I fixed process_calculation, expected ("OK", 12, "") but the function did not return the expected result.
+  . Passing: After fixing process_calculation, I ran the same command again and the test passed.
+  . Saved logs: evidence/fix-commit.txt
+                evidence/local-before.txt
+
+- Failing/passing CI runs:
+  . Failed CI URL: https://github.com/AdamDewell/Calculator/actions/runs/45414365289
+  . Passed CI URL: https://github.com/AdamDewell/Calculator/actions/runs/48358969602
+  . Saved files: evidence/BeforeFixScreenshot.png
+                 evidence/FixScreenshot.png
+
+- CI diagnosis:
+  . Workflow: Calculator CI
+  . Run: Add test for missing batch addition v5
+  . Event: Push
+  . Branch: coursework
+  . Commit: 3661212
+  . Status: Failed
+  . Duration: 13 seconds
+  . Failed step: tests (exit code 1)
+  
+- Cause and implementation fix: 
+  . Cause: The code in the batch calclator didnt work and called NotImplementedError
+  . Implementation fix: Updated process_calculation function in batch_calcualtor.py to validate inputs and return expected results.                
+=======
 - Requirement and retained test: [R number, test file/function]
 - Expected result and actual failure: [your explanation]
 - Before/fix commits: [hashes]
@@ -35,6 +94,7 @@ missing feature is acceptable; retain the test in the final suite.
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
+>>>>>>> origin/main
 
 ## 3. Repeatable checks and local hook
 
@@ -49,10 +109,28 @@ commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 4. Native and container batch runs
 
+<<<<<<< HEAD
+- Native normal/mixed runs:
+  . Command: python3 batch_runner.py data/mixed.csv mixed-results.csv
+  . Output: evidence/mixed-output.txt
+  . Error file: evidence/mixed-errors.txt
+  . Results: mixed-results.csv
+
+- Container build/run commands and image tag: [README reference or commands]
+
+- Input/output transfer: [how files enter and leave the container]
+
+- Mixed-run interpretation: [summary, one error and later successful records]
+  . Summary: Mixed batch had 8 calculation records. All 8 were processed with 4 calculations succeeding and 4 failing.
+  . Error: An error occured at record 2 returning "DIVISION_BY_ZERO". This is because 9 was divided by 0 however divison by 0 is not a valid calculation so the runner recorded an error
+  . Later Successful: After record 2 failed the runner continued processing, record 3 (multiplication) worked successfully, record 6 (division) also worked successful even with a decimal value as the answer.
+
+=======
 - Native normal/mixed runs: [commands and saved output/diagnostic paths]
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: [summary, one error and later successful records]
+>>>>>>> origin/main
 - Python version and Docker environment: [what you used]
 
 ## 5. Container checks in CI during development
