@@ -3,7 +3,6 @@ from batch_calculator import process_calculation
 def test_process_calculation():
     assert process_calculation("add", "7", "5") == ("OK", 12, "")
 
-<<<<<<< HEAD
 def test_process_calculation_sub():
     assert process_calculation("subtract", "10", "3") == ("OK", 7, "")
 
@@ -30,17 +29,3 @@ def test_process_calculation_unkown():
 
 def test_process_calculation_zeroDiv():
     assert process_calculation("divide", "10", "0") == ("ERROR", "", "DIVISION_BY_ZERO")
-
-
-
-
-
-
-
-
-
-
-######
-=======
-#
->>>>>>> origin/main
