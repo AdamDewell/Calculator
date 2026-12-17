@@ -1,12 +1,3 @@
-<<<<<<< HEAD
-"""Suuuuuuuupplied CSV runner. You may use this file unchanged and acknowledge it.
-=======
-"""Supplied CSV runner. You may use this file unchanged and acknowledge it.
->>>>>>> origin/main
-
-Example: python3 batch_runner.py data/normal.csv results.csv
-Complete process_calculation in batch_calculator.py before running a batch.
-"""
 
 import argparse
 import csv
