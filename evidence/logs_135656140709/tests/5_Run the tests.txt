@@ -1,0 +1,34 @@
+﻿2026-12-18T00:30:25.2165193Z ##[group]Run ./scripts/check.sh
+2026-12-18T00:30:25.2165549Z [36;1m./scripts/check.sh[0m
+2026-12-18T00:30:25.2193653Z shell: /usr/bin/bash -e {0}
+2026-12-18T00:30:25.2194034Z env:
+2026-12-18T00:30:25.2194326Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-18T00:30:25.2194716Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-18T00:30:25.2195140Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-18T00:30:25.2195486Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-18T00:30:25.2195876Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-18T00:30:25.2196221Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-18T00:30:25.2196504Z ##[endgroup]
+2026-12-18T00:30:26.0719807Z ============================= test session starts ==============================
+2026-12-18T00:30:26.0721339Z platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3
+2026-12-18T00:30:26.0722950Z cachedir: .pytest_cache
+2026-12-18T00:30:26.0723977Z rootdir: /home/runner/work/Calculator/Calculator
+2026-12-18T00:30:26.0864265Z collecting ... collected 15 items
+2026-12-18T00:30:26.0868796Z
+2026-12-18T00:30:26.0869307Z test_batch_calculator.py::test_process_calculation PASSED                [  6%]
+2026-12-18T00:30:26.0873529Z test_batch_calculator.py::test_process_calculation_sub PASSED            [ 13%]
+2026-12-18T00:30:26.0877308Z test_batch_calculator.py::test_process_calculation_multi PASSED          [ 20%]
+2026-12-18T00:30:26.0880609Z test_batch_calculator.py::test_process_calculation_divide PASSED         [ 26%]
+2026-12-18T00:30:26.0884328Z test_batch_calculator.py::test_process_calculation_negative PASSED       [ 33%]
+2026-12-18T00:30:26.0887248Z test_batch_calculator.py::test_process_calculation_decimal PASSED        [ 40%]
+2026-12-18T00:30:26.0890296Z test_batch_calculator.py::test_process_calculation_white PASSED          [ 46%]
+2026-12-18T00:30:26.0893913Z test_batch_calculator.py::test_process_calculation_operarion PASSED      [ 53%]
+2026-12-18T00:30:26.0896920Z test_batch_calculator.py::test_process_calculation_unkown PASSED         [ 60%]
+2026-12-18T00:30:26.0900472Z test_batch_calculator.py::test_process_calculation_zeroDiv PASSED        [ 66%]
+2026-12-18T00:30:26.0903956Z test_calculator.py::test_add PASSED                                      [ 73%]
+2026-12-18T00:30:26.0907073Z test_calculator.py::test_divide PASSED                                   [ 80%]
+2026-12-18T00:30:26.0910057Z test_calculator.py::test_subtract PASSED                                 [ 86%]
+2026-12-18T00:30:26.0913639Z test_calculator.py::test_multiply PASSED                                 [ 93%]
+2026-12-18T00:30:26.1041334Z test_calculator.py::test_mutiply_zero PASSED                             [100%]
+2026-12-18T00:30:26.1042176Z
+2026-12-18T00:30:26.1042541Z ============================== 15 passed in 0.03s ==============================
